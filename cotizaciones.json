@@ -1,38 +1,38 @@
 {
   "SPY": {
-    "precio": 12.4369,
-    "precio_ars": 20210.0,
-    "tipo_cambio_ars_por_usd": 1625.0,
-    "actualizado": "2026-12-16T09:35:59.250755+00:00"
+    "precio": 12.561,
+    "precio_ars": 20330.0,
+    "tipo_cambio_ars_por_usd": 1618.5,
+    "actualizado": "2026-12-17T01:53:33.855370+00:00"
   },
   "BTCUSDT": {
-    "precio": 43828.0,
-    "variacion_24h_pct": -1.931603942961321,
+    "precio": 44877.0,
+    "variacion_24h_pct": 0.7709221933420339,
     "fuente": "CoinGecko",
-    "actualizado": "2026-12-16T09:35:59.882840+00:00"
+    "actualizado": "2026-12-17T01:53:34.256400+00:00"
   },
   "ETHUSDT": {
-    "precio": 1365.31,
-    "variacion_24h_pct": -0.496971773825305,
+    "precio": 1389.59,
+    "variacion_24h_pct": 0.21232999937755725,
     "fuente": "CoinGecko",
-    "actualizado": "2026-12-16T09:35:59.882840+00:00"
+    "actualizado": "2026-12-17T01:53:34.256400+00:00"
   },
   "XPD": {
-    "precio": 3.86,
-    "precio_ars": 3.86,
+    "precio": 4.045,
+    "precio_ars": 4.045,
     "fuente": "Data912",
-    "actualizado": "2026-12-16T09:35:59.722515+00:00"
+    "actualizado": "2026-12-17T01:53:34.102533+00:00"
   },
   "EWZD": {
-    "precio": 15.23,
-    "precio_ars": 15.23,
+    "precio": 15.21,
+    "precio_ars": 15.21,
     "fuente": "Data912",
-    "actualizado": "2026-12-16T09:35:59.722294+00:00"
+    "actualizado": "2026-12-17T01:53:34.102320+00:00"
   },
   "NUD": {
-    "precio": 6.66,
-    "precio_ars": 6.66,
+    "precio": 6.53,
+    "precio_ars": 6.53,
     "fuente": "Data912",
-    "actualizado": "2026-12-16T09:35:59.722403+00:00"
+    "actualizado": "2026-12-17T01:53:34.102423+00:00"
   }
 }
